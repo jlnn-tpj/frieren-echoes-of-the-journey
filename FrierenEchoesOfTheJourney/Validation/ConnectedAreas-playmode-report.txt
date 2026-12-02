@@ -1,0 +1,125 @@
+Connected journey Play Mode verification
+Unity: 2019.4.41f2
+Scenes: GuildHub and VillageForest
+Interaction and combat use the same methods as the keyboard handlers; saves are isolated fixtures.
+PASS: Runs in the requested Unity 2019.4.41f2 editor
+PASS: Quest, player and gold ledger load from the existing Guild Hub scene
+PASS: A fresh session starts before quest acceptance
+PASS: Visible objective matches NotStarted in GuildHub
+PASS: ReceptionistDesk has an enabled solid collider
+PASS: WallTop has an enabled solid collider
+PASS: WallBottom has an enabled solid collider
+PASS: WallLeft has an enabled solid collider
+PASS: WallRight has an enabled solid collider
+PASS: Player has an enabled collider and top-down gravity settings
+PASS: Player cannot walk through the desk (y=0.735)
+PASS: Top wall blocks movement
+PASS: Bottom wall blocks movement
+PASS: Left wall blocks movement
+PASS: Right wall blocks movement
+PASS: Ledger cannot be taken before accepting the quest
+PASS: Talking is limited to receptionist range
+PASS: Receptionist can be reached across the solid desk; dialogue stops movement
+PASS: Closing the offer restores movement without accepting
+PASS: Accepting the offer starts the search and restores movement
+PASS: Visible objective matches FindLedger in GuildHub
+PASS: Disk save records quest stage FindLedger
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Accepted quest persists into the forest
+PASS: Visible objective matches FindLedger in VillageForest
+PASS: Forest rock blocks the player
+PASS: Forest pond blocks the player
+PASS: Forest tree trunk blocks the player
+PASS: Forest boundary keeps the player in the area
+PASS: Forest path remains open for exploration
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Returning to the guild restores the active search and uncollected ledger
+PASS: Receptionist gives a reminder while the ledger is missing
+PASS: The ledger cannot be collected remotely
+PASS: Picking up the ledger hides it and changes the objective to return
+PASS: Visible objective matches ReturnLedger in GuildHub
+PASS: Disk save records quest stage ReturnLedger
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: The carried ledger persists into the forest
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Collected ledger stays hidden after an area round trip
+PASS: The quest cannot be completed away from the receptionist
+PASS: Receptionist recognizes the carried ledger
+PASS: Closing the return dialogue keeps the ledger until hand-in
+PASS: Handing in the ledger completes the quest exactly once
+PASS: Visible objective matches Complete in GuildHub
+PASS: Closing the completion dialogue restores movement
+PASS: Repeated conversations preserve completion and do not respawn the ledger
+PASS: Disabling and re-enabling the controller leaves movement usable
+PASS: Disk save records quest stage Complete
+PASS: Save format writes a new file
+PASS: Replacing a save retains a backup of the preceding save
+PASS: A damaged primary save recovers the valid backup
+PASS: Unreadable saves are handled without an exception
+PASS: Unknown quest states, scenes and save versions are rejected
+PASS: Rapid consecutive saves remain readable across area changes
+PASS: Loading retries a briefly locked save instead of losing progress
+PASS: Saving retries a briefly locked file
+PASS: Retried saves contain the latest player state
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Explicit save succeeds in Village Forest
+PASS: Disk save records quest stage Complete
+Restarting Play Mode to verify disk persistence with a new runtime session.
+PASS: A fresh Play Mode session reloads completed quest progress from disk
+PASS: Startup resumes the saved area even when Guild Hub was opened first
+PASS: Visible objective matches Complete in VillageForest
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Completed quest and hidden ledger survive restart and return travel
+PASS: Manual save records the current player position
+PASS: Manual load succeeds in the current area
+PASS: Manual load restores the saved player position
+PASS: A save inside an obstacle can be loaded safely
+PASS: Blocked saved positions fall back to a clear arrival point
+PASS: Different-area save writes successfully: Journey saved.
+PASS: Manual load can resume a different saved area
+PASS: Visible objective matches Complete in VillageForest
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Repeated travel leaves one camera and one audio listener
+RESULT: PASSED

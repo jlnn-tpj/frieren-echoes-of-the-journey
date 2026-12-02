@@ -1,0 +1,107 @@
+New Game reset Play Mode verification
+Unity: 2019.4.41f2
+Scenes: GuildHub and VillageForest
+Interaction and combat use the same methods as the keyboard handlers; saves are isolated fixtures.
+PASS: New Game runs in Unity 2019.4.41f2
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: The journey save is readable
+PASS: A new game cannot start without first opening its confirmation
+PASS: The HUD has mouse input support for the New Game and confirmation buttons
+PASS: The visible New Game button opens confirmation and stops movement
+PASS: Confirmation blocks duplicate prompts, combat, items, loading, inventory and travel
+PASS: Confirmation is visible and blocks clicks on the underlying game
+PASS: Cancel closes confirmation, restores movement and leaves the save byte-for-byte unchanged
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: New Game can be requested from inventory without overlapping menus
+PASS: Cancelling from inventory restores normal play
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: The brief defeat-recovery transition cannot be interrupted by a reset prompt
+PASS: The New Game button is disabled during defeat recovery
+PASS: The advanced test checkpoint can be restored after the recovery check
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: A reset prompt cannot interrupt an active scene transition
+PASS: New Game safely closes an existing conversation before confirmation
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: New Game safely replaces an open shop with its confirmation
+PASS: Cancelling from the shop keeps normal play and saving usable
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: Confirmation can be opened again before starting over
+PASS: A locked save prevents reset and keeps confirmation open for retry or cancellation
+PASS: A failed reset preserves the existing primary save
+PASS: The existing journey retains both completed quests, coins, potions and injured health
+PASS: A failed reset clearly reports that the current journey was kept
+PASS: The confirmation button starts one reset and rejects repeated confirmation
+PASS: New Game reloads the Guild Hub even when the player was already in that area
+PASS: New Game arrives in the Guild Hub
+PASS: New Game clears both quests, coins and potions and restores full health
+PASS: The player starts at the original arrival point with movement usable and all menus closed
+PASS: The gold ledger and receptionist are ready for a new playthrough
+PASS: Restarting leaves one journey session, player, HUD, canvas and UI event system
+PASS: Visible objective matches NotStarted in GuildHub
+PASS: The journey save is readable
+PASS: The fresh journey is persisted in the save file
+PASS: The journey save is readable
+PASS: The previous journey is retained in a separate local checkpoint
+PASS: Manual load remains available after starting a new game
+PASS: New Game arrives in the Guild Hub
+PASS: New Game clears both quests, coins and potions and restores full health
+PASS: The player starts at the original arrival point with movement usable and all menus closed
+PASS: The gold ledger and receptionist are ready for a new playthrough
+PASS: Restarting leaves one journey session, player, HUD, canvas and UI event system
+PASS: Visible objective matches NotStarted in GuildHub
+PASS: The journey save is readable
+PASS: The fresh journey is persisted in the save file
+PASS: The receptionist offers the ledger quest again
+PASS: The ledger quest can be accepted in the new game
+PASS: The reset ledger can be collected again
+PASS: The ledger can be handed in again after a reset
+PASS: Forest Patrol can be unlocked again without restoring an old reward
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: The new patrol spawns a fresh slime encounter
+PASS: A second New Game can start from Village Forest
+PASS: Repeated reset requests cannot interrupt the pending reset
+PASS: Resetting from the forest unloads the previous encounter
+PASS: New Game arrives in the Guild Hub
+PASS: New Game clears both quests, coins and potions and restores full health
+PASS: The player starts at the original arrival point with movement usable and all menus closed
+PASS: The gold ledger and receptionist are ready for a new playthrough
+PASS: Restarting leaves one journey session, player, HUD, canvas and UI event system
+PASS: Visible objective matches NotStarted in GuildHub
+PASS: The journey save is readable
+PASS: The fresh journey is persisted in the save file
+PASS: The journey save is readable
+PASS: Backup recovery after New Game cannot resurrect the previous journey
+PASS: The fresh journey remains saved before restarting Play Mode
+PASS: New Game arrives in the Guild Hub
+PASS: New Game clears both quests, coins and potions and restores full health
+PASS: The player starts at the original arrival point with movement usable and all menus closed
+PASS: The gold ledger and receptionist are ready for a new playthrough
+PASS: Restarting leaves one journey session, player, HUD, canvas and UI event system
+PASS: Visible objective matches NotStarted in GuildHub
+PASS: The journey save is readable
+PASS: The fresh journey is persisted in the save file
+PASS: New Game remains available in the restarted session
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: The old defeated or active slime is not restored before the patrol is accepted again
+PASS: UI mouse input remains available after post-reset travel
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: The new quest state remains fresh after another area round trip
+RESULT: PASSED

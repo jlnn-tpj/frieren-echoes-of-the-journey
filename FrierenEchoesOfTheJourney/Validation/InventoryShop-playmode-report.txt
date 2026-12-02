@@ -1,0 +1,103 @@
+Inventory and guild shop Play Mode verification
+Unity: 2019.4.41f2
+Scenes: GuildHub and VillageForest
+Interaction and combat use the same methods as the keyboard handlers; saves are isolated fixtures.
+PASS: Inventory and shop run in Unity 2019.4.41f2
+PASS: Version-2 saves retain quest rewards, coins and health while starting with zero potions
+PASS: Migration preserves an injured player's older coins, active quest and forest position
+PASS: Purchases and shop access are rejected away from the receptionist
+PASS: Opening inventory stops movement and clears player velocity
+PASS: Inventory cannot overlap the shop or start scene travel
+PASS: An empty bag cannot consume an item or alter health
+PASS: The visible inventory panel matches the open menu
+PASS: The item panel displays current potion and coin totals
+PASS: Toggling inventory closed restores movement
+PASS: Conversations block opening a second inventory menu
+PASS: The receptionist's shop can open from dialogue without changing quest progress
+PASS: Shop purchase input cannot also open a quest conversation
+PASS: Shop mode prevents overlapping inventory or potion use
+PASS: One purchase spends exactly 10 coins and grants exactly one potion
+PASS: Inventory save is readable
+PASS: Disk save contains 1 potions, 15 coins, 5 HP and both completed quests
+PASS: The 25-coin quest reward buys two potions and leaves five coins
+PASS: Insufficient funds cannot overspend coins or add an item
+PASS: Inventory save is readable
+PASS: Disk save contains 2 potions, 5 coins, 5 HP and both completed quests
+PASS: The visible shop panel matches the open menu
+PASS: The item panel displays current potion and coin totals
+PASS: Closing the shop restores movement and prevents further purchases
+PASS: Using a potion at full health keeps the item
+PASS: Inventory save is readable
+PASS: A saved inventory checkpoint loads successfully
+PASS: A full potion bag rejects purchases without spending coins
+PASS: A saved inventory checkpoint loads successfully
+PASS: Invalid potion quantities are rejected by save validation
+PASS: Loading restores potion and coin counts together
+PASS: Inventory save is readable
+PASS: A saved inventory checkpoint loads successfully
+PASS: Potion use during a conversation cannot heal or consume inventory
+PASS: Inventory opens while the player is injured
+PASS: A potion restores three HP and consumes one item without spending more coins
+PASS: Repeated use at full health does not waste the remaining potion
+PASS: The visible inventory panel matches the open menu
+PASS: The item panel displays current potion and coin totals
+PASS: Inventory save is readable
+PASS: Disk save contains 1 potions, 5 coins, 5 HP and both completed quests
+PASS: Inventory save is readable
+PASS: Saving from inventory keeps the menu open and its item state intact
+PASS: A saved inventory checkpoint loads successfully
+PASS: Potion healing is capped at maximum health
+PASS: An exhausted inventory cannot underflow or spend coins
+PASS: Inventory save is readable
+PASS: Disk save contains 0 potions, 5 coins, 5 HP and both completed quests
+PASS: A saved inventory checkpoint loads successfully
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Purchased items and coins persist when entering the forest
+PASS: The guild shop cannot be opened or used remotely in the forest
+PASS: Inventory save is readable
+PASS: A saved inventory checkpoint loads successfully
+PASS: Inventory can open during an incoming slime attack
+PASS: Inventory cancels the incoming attack and stops the enemy without damaging the player
+PASS: Paused enemies cannot be damaged while inventory is open
+PASS: A saved inventory checkpoint loads successfully
+PASS: Inventory also opens in Village Forest
+PASS: Inventory blocks combat damage, attacks and nearby entrance interaction
+PASS: Leaving the forest inventory restores player movement
+PASS: Normal combat actions resume after inventory closes
+PASS: Forest inventory state saves successfully
+PASS: Inventory save is readable
+PASS: A saved inventory checkpoint loads successfully
+PASS: Inventory can reopen after loading a saved health state
+PASS: Potion use also heals and consumes the item in the forest
+PASS: Inventory save is readable
+PASS: Disk save contains 0 potions, 5 coins, 5 HP and both completed quests
+PASS: A saved inventory checkpoint loads successfully
+PASS: Loading from an open inventory closes it and restores the saved item and health values
+PASS: A nonempty inventory is saved before restarting Play Mode
+PASS: Inventory save is readable
+PASS: Disk save contains 1 potions, 5 coins, 2 HP and both completed quests
+PASS: A new runtime restores the purchased potion, spent coins and saved health from disk
+PASS: Inventory persistence preserves both completed quests
+PASS: A new session starts with menus closed and movement usable
+PASS: The restored inventory can be opened
+PASS: The visible inventory panel matches the open menu
+PASS: The item panel displays current potion and coin totals
+PASS: The restored potion is usable once after a restart
+PASS: A used restored potion cannot be consumed twice
+PASS: Inventory save is readable
+PASS: Disk save contains 0 potions, 5 coins, 5 HP and both completed quests
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Spent items remain spent and the claimed quest reward cannot be farmed for shop coins
+RESULT: PASSED

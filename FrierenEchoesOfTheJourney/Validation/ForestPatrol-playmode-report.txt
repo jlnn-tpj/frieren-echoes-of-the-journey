@@ -1,0 +1,101 @@
+Forest Patrol combat Play Mode verification
+Unity: 2019.4.41f2
+Scenes: GuildHub and VillageForest
+Interaction and combat use the same methods as the keyboard handlers; saves are isolated fixtures.
+PASS: Combat runs in Unity 2019.4.41f2
+PASS: A version-1 save migrates its completed ledger quest without auto-accepting Forest Patrol
+PASS: Migrated saves start combat with full health and zero coins
+PASS: Guild Hub remains a safe area without combat damage
+PASS: Rewards and victories cannot be recorded before the patrol
+PASS: Visible objective matches Complete in GuildHub
+PASS: Visible health and coin totals match saved journey state
+PASS: Receptionist offers Forest Patrol after the ledger quest and pauses movement
+PASS: Magic attacks are blocked during conversations
+PASS: Closing the offer leaves the patrol unaccepted
+PASS: Accepting Forest Patrol starts the hunt and restores movement
+PASS: The patrol cannot be accepted twice or pay a reward early
+PASS: Disk save preserves ledger completion, HuntSlime, 0 coins and current health
+PASS: Receptionist explains the attack control during the active hunt
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: The accepted patrol spawns one three-health slime on the forest path
+PASS: Area travel preserves health without duplicating the slime
+PASS: Rewards cannot be claimed from the forest
+PASS: Visible objective matches Complete in VillageForest
+PASS: Visible health and coin totals match saved journey state
+PASS: Space's attack method casts a magic pulse in the forest
+PASS: Attack cooldown prevents instant repeats and distant enemies are unharmed
+PASS: The slime approaches a nearby player using Physics2D
+PASS: The slime shows an amber warning before its attack deals damage
+PASS: A landed slime attack removes one player health
+PASS: Temporary invulnerability prevents repeated contact damage in one hit window
+PASS: Manual save stores damage taken during the hunt
+PASS: Manual load restores an active combat quest
+PASS: Loading restores saved health and position
+PASS: A later hit can damage the player after invulnerability expires
+PASS: A later hit can damage the player after invulnerability expires
+PASS: A later hit can damage the player after invulnerability expires
+PASS: The final hit triggers player defeat
+PASS: Defeat pauses movement and attacks while recovery is in progress
+PASS: Save, load and travel cannot interrupt defeat recovery
+PASS: Defeat restores full health at the safe forest entrance
+PASS: Recovery keeps quest progress and gives no unearned coins
+PASS: Disk save preserves ledger completion, HuntSlime, 0 coins and current health
+PASS: Magic pulses cannot hit a slime through a solid tree trunk
+PASS: A clear pulse in range removes one slime health
+PASS: A landed pulse knocks the slime away from the player
+PASS: Repeated input during cooldown cannot deal extra damage
+PASS: The slime requires another timed hit
+PASS: The third pulse defeats the slime and advances Forest Patrol
+PASS: Defeated enemies cannot award duplicate victories or coins
+PASS: Disk save preserves ledger completion, ReturnToGuild, 0 coins and current health
+PASS: The defeated slime's reward still requires returning to the guild
+PASS: Visible objective matches Complete in VillageForest
+PASS: Visible health and coin totals match saved journey state
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Receptionist recognizes the completed patrol and offers its reward
+PASS: Closing the reward dialogue keeps the reward unclaimed
+PASS: Hand-in completes Forest Patrol and adds exactly 25 coins
+PASS: Disk save preserves ledger completion, Complete, 25 coins and current health
+PASS: Visible objective matches Complete in GuildHub
+PASS: Visible health and coin totals match saved journey state
+PASS: Later conversations acknowledge the claimed reward
+PASS: Repeat conversations and reward calls cannot farm coins or restart the patrol
+PASS: Invalid health, negative coins and patrol progress without the ledger prerequisite are rejected
+PASS: Area entrance targets VillageForest
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to VillageForest
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in VillageForest
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Returning to the forest does not respawn the defeated quest slime
+PASS: Completed patrol and reward save before restarting Play Mode
+PASS: Disk save preserves ledger completion, Complete, 25 coins and current health
+PASS: A fresh runtime restores both completed quests from disk
+PASS: The coin reward and player health survive restarting Play Mode
+PASS: The quest slime stays defeated after restarting the game session
+PASS: Visible objective matches Complete in VillageForest
+PASS: Visible health and coin totals match saved journey state
+PASS: Area entrance targets GuildHub
+PASS: Entrance rejects interaction from outside its range
+PASS: Entrance starts travel to GuildHub
+PASS: Repeated interaction cannot start a second scene load
+PASS: Travel arrives at the correct safe entrance in GuildHub
+PASS: Movement is restored with zero arrival velocity
+PASS: Scene travel leaves one player, one journey session and one HUD
+PASS: Receptionist remembers the claimed reward after a restart
+PASS: Reward duplication remains blocked after a restart
+PASS: Disk save preserves ledger completion, Complete, 25 coins and current health
+RESULT: PASSED

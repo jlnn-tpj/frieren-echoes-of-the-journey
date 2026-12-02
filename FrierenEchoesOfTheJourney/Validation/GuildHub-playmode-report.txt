@@ -1,0 +1,38 @@
+Guild Hub Play Mode verification
+Unity: 2019.4.41f2
+Scene: Assets/Scenes/GuildHub/GuildHub.unity
+Automated interaction uses the same Interact/CloseDialogue methods as E/Escape.
+PASS: Runs in the requested Unity 2019.4.41f2 editor
+PASS: Quest, player and gold ledger load from the existing Guild Hub scene
+PASS: A fresh session starts before quest acceptance
+PASS: Visible objective matches NotStarted
+PASS: ReceptionistDesk has an enabled solid collider
+PASS: WallTop has an enabled solid collider
+PASS: WallBottom has an enabled solid collider
+PASS: WallLeft has an enabled solid collider
+PASS: WallRight has an enabled solid collider
+PASS: Player has an enabled collider and top-down gravity settings
+PASS: Player cannot walk through the desk (y=0.735)
+PASS: Top wall blocks movement
+PASS: Bottom wall blocks movement
+PASS: Left wall blocks movement
+PASS: Right wall blocks movement
+PASS: Ledger cannot be taken before accepting the quest
+PASS: Talking is limited to receptionist range
+PASS: Receptionist can be reached across the solid desk; dialogue stops movement
+PASS: Closing the offer restores movement without accepting
+PASS: Accepting the offer starts the search and restores movement
+PASS: Visible objective matches FindLedger
+PASS: Receptionist gives a reminder while the ledger is missing
+PASS: The ledger cannot be collected remotely
+PASS: Picking up the ledger hides it and changes the objective to return
+PASS: Visible objective matches ReturnLedger
+PASS: The quest cannot be completed away from the receptionist
+PASS: Receptionist recognizes the carried ledger
+PASS: Closing the return dialogue keeps the ledger until hand-in
+PASS: Handing in the ledger completes the quest exactly once
+PASS: Visible objective matches Complete
+PASS: Closing the completion dialogue restores movement
+PASS: Repeated conversations preserve completion and do not respawn the ledger
+PASS: Disabling and re-enabling the controller leaves movement usable
+RESULT: PASSED

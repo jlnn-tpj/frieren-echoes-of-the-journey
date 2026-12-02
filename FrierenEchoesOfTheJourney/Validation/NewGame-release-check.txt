@@ -1,0 +1,23 @@
+New Game release verification - 2026-12-02 (Asia/Manila)
+
+Unity: 2019.4.41f2 (6b23d448b533)
+
+PASS: New Game Play Mode verification: 102 checks.
+PASS: Connected journey regression: 119 checks.
+PASS: Forest Patrol regression: 96 checks.
+PASS: Inventory and shop regression: 98 checks.
+PASS: Total: 415 automated checks, plus keyboard and mouse observations
+      recorded in NewGame-interactive-check.txt.
+PASS: The save-write failure warning is intentional: the reset suite locks
+      its scratch save and confirms that the current journey is retained.
+PASS: The real player's existing save and backup hashes remained unchanged.
+PASS: PlayerMovement.cs, Player.png, manifest.json, packages-lock.json and
+      ProjectVersion.txt match the original D: project byte-for-byte.
+PASS: Compared with InventoryShop-before-new-game.zip, all existing
+      non-validation files are unchanged except GuildHubVerification.cs,
+      JourneySaveStore.cs, JourneySession.cs, GuildQuestHUD.cs and README.md.
+      This includes both scenes, existing art and project settings.
+PASS: The pre-change checkpoint and previous milestone ZIPs are retained.
+
+The delivery excludes Library, Temp, generated IDE files, local player saves
+and Validation/VerificationSaves fixtures. The original D: project is untouched.

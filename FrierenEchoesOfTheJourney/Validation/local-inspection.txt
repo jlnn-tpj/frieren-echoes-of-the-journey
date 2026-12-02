@@ -1,0 +1,11 @@
+Local project inspection — 1 December 2026
+Source: D:/Program Files/frieren/FrierenEchoesOfTheJourney
+Source project and supplied ZIPs were preserved.
+Assets.zip: 30 files match the extracted local source (SHA-256).
+Packages.zip: 2 files match the extracted local source (SHA-256).
+ProjectSettings.zip: 20 files match the extracted local source (SHA-256).
+Found locally: GuildHub scene geometry, placeholder sprites, PlayerMovement.cs.
+Missing locally: enabled player/desk collisions, wall colliders, receptionist interaction, ledger quest and objective UI.
+Recreated only those demo features in the workspace copy.
+Only pre-existing files changed in the copy: GuildHub.unity and EditorBuildSettings.asset.
+Movement script, packages, package lock, Unity version and other original files remain byte-identical.

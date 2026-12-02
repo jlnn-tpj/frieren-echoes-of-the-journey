@@ -1,0 +1,22 @@
+Unity 2019.4.41f2 - New Game keyboard and mouse check
+Date: 2026-12-02 (Asia/Manila)
+
+Used Frieren > Preview New Game Controls (Isolated Save).
+The fixture started in Village Forest with completed quests, 5 coins,
+2 potions and 2 HP. The player's real save was not used.
+
+PASS: Clicking New Game [N] opened the confirmation overlay.
+PASS: Escape cancelled and retained the advanced journey in the HUD.
+PASS: N opened the confirmation from normal play.
+PASS: Clicking Cancel closed it and retained existing progress.
+PASS: N followed by E reset to Guild Hub with the ledger visible,
+      unaccepted quests, 0 coins, 0 potions and 5 HP.
+PASS: The isolated JSON save contained the same fresh state.
+PASS: N and the Start New Game button worked after the first reset,
+      including a Guild Hub to Guild Hub reload.
+PASS: All confirmation text and buttons fit the Game view.
+PASS: Stopping Play Mode returned to the saved Guild Hub editor scene.
+
+The automated NewGame-playmode-report.txt covers cancellation without
+save changes, reset failure, replayable quests, backup recovery, menu
+and combat blocking, scene transitions and a fresh Play Mode session.

@@ -1,0 +1,15 @@
+Unity 2019.4.41f2 — interactive keyboard and visual check
+
+PASS: The existing purple player responds to WASD input in the Game view.
+PASS: Near the desk, the HUD displays [E] Talk to receptionist.
+PASS: Pressing E opens the receptionist's quest offer.
+PASS: The conversation text and [E] Accept quest / [Esc] Close prompts fit their panels.
+PASS: Pressing E again accepts the quest and closes the conversation.
+PASS: The visible objective changes to Find the gold ledger in the Guild Hall.
+PASS: The completion objective and thank-you conversation fit their panels in the captured Game view.
+PASS: Leaving Play Mode restores the player's saved starting position (0, 0).
+
+For the keyboard check, the player was temporarily positioned at (0, 0.7) in
+the Play Mode Inspector. No runtime transform or quest state was saved.
+Full quest, range guards and all five obstacle collisions are covered by
+GuildHub-playmode-report.txt, using the real scene and Physics2D in Play Mode.
